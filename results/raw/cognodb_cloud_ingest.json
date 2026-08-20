@@ -1,0 +1,15 @@
+{
+  "total_nodes": 37700,
+  "total_edges": 289003,
+  "total_entities": 326703,
+  "nodes_load_time_s": 16.7864,
+  "edges_load_time_s": 129.7752,
+  "index_creation_time_s": 0.9903,
+  "total_wall_clock_s": 147.5519,
+  "nodes_per_sec": 2245.86,
+  "edges_per_sec": 2226.95,
+  "entities_per_sec": 2214.16,
+  "platform": "CognoDB Cloud",
+  "tier": "Free C0 (Burstable 0.5 vCPU, 256 MB RAM, 1 GB Disk)",
+  "batch_size": 1000
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "concurrency_clients": 1,
+    "duration_seconds": 30.18,
+    "total_operations": 94,
+    "successful_operations": 94,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 3.11,
+    "read_p50_ms": 306.6033,
+    "read_p95_ms": 416.8698,
+    "read_mean_ms": 318.1976,
+    "write_p50_ms": 310.7853,
+    "write_p95_ms": 463.2962,
+    "write_mean_ms": 334.8382,
+    "platform": "CognoDB Cloud",
+    "tier": "Free C0 (Burstable 0.5 vCPU, 256 MB RAM, 1 GB Disk)"
+  },
+  {
+    "concurrency_clients": 10,
+    "duration_seconds": 30.29,
+    "total_operations": 797,
+    "successful_operations": 797,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 26.31,
+    "read_p50_ms": 302.7051,
+    "read_p95_ms": 627.8958,
+    "read_mean_ms": 383.9441,
+    "write_p50_ms": 286.5961,
+    "write_p95_ms": 588.0172,
+    "write_mean_ms": 356.1375,
+    "platform": "CognoDB Cloud",
+    "tier": "Free C0 (Burstable 0.5 vCPU, 256 MB RAM, 1 GB Disk)"
+  },
+  {
+    "concurrency_clients": 40,
+    "duration_seconds": 30.94,
+    "total_operations": 2097,
+    "successful_operations": 2097,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 67.78,
+    "read_p50_ms": 488.6337,
+    "read_p95_ms": 1004.8944,
+    "read_mean_ms": 560.7633,
+    "write_p50_ms": 601.1834,
+    "write_p95_ms": 1256.8699,
+    "write_mean_ms": 659.6506,
+    "platform": "CognoDB Cloud",
+    "tier": "Free C0 (Burstable 0.5 vCPU, 256 MB RAM, 1 GB Disk)"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "dataset_name": "SNAP GitHub Social Network (musae_git)",
+  "source_url": "https://snap.stanford.edu/data/git_web_ml.zip",
+  "nodes_count": 37700,
+  "edges_count": 289003,
+  "relationship_type": "FOLLOWS",
+  "node_attributes": [
+    "id",
+    "name",
+    "developer_type"
+  ],
+  "nodes_file_bytes": 779895,
+  "edges_file_bytes": 5907195,
+  "nodes_sha256": "2528c410fcfe821a2617b54d97d9a125e5e48a5fc53e1d0397ce5a0b74abb002",
+  "edges_sha256": "c471f8ca18ff62b46a4a59d1348ceb1e6b42b7bd9b13b565f885a75f27ec3d38",
+  "status": "VALIDATED"
+}

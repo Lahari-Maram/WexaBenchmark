@@ -1,0 +1,15 @@
+{
+  "total_nodes": 37700,
+  "total_edges": 289003,
+  "total_entities": 326703,
+  "nodes_load_time_s": 34.6205,
+  "edges_load_time_s": 271.2413,
+  "index_creation_time_s": 0.5231,
+  "total_wall_clock_s": 306.3849,
+  "nodes_per_sec": 1088.95,
+  "edges_per_sec": 1065.48,
+  "entities_per_sec": 1066.32,
+  "platform": "Memgraph Cloud",
+  "tier": "14-Day Trial / Free Tier (1-2 vCPU, 1 GB RAM, In-Memory C++ Engine)",
+  "batch_size": 1000
+}

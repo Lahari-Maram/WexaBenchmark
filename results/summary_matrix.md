@@ -1,0 +1,10 @@
+# Graph Database Benchmark Summary Matrix
+
+| Platform | Tier / Specs | Total Ingest Time (s) | Ingest Nodes/s | Ingest Edges/s | W2 Point Lookup p50 (ms) | W2 Point Lookup p95 (ms) | W3 Indexed Lookup p50 (ms) | W3 Indexed Lookup p95 (ms) | W4 1-Hop Traversal p50 (ms) | W4 1-Hop Traversal p95 (ms) | W5 2-Hop Traversal p50 (ms) | W5 2-Hop Traversal p95 (ms) | W6 3-Hop Traversal p50 (ms) | W6 3-Hop Traversal p95 (ms) | W7 Aggregation p50 (ms) | W7 Aggregation p95 (ms) | W8 QPS (1 Client) | W8 QPS (10 Clients) | W8 QPS (40 Clients) | Baseline Ping RTT p50 (ms) | Baseline Ping RTT p95 (ms) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ArangoDB | Self-Hosted Standalone (1.0 vCPU Affinity 0x1, 256 MB Block Cache, 64 MB Memtable, RocksDB) | 29.4363 | 23984.72 | 10777.49 | 2.2108 | 9.3692 | 23.6534 | 61.2562 | 2.1025 | 3.0811 | 4.682 | 6.0666 | 17.0375 | 309.4491 | 2004.1732 | 4306.145 | 84.74 | 82.88 | 69.91 | 1.591 | 1.9214 |
+| CognoDB Cloud | Free C0 (Burstable 0.5 vCPU, 256 MB RAM, 1 GB Disk) | 147.5519 | 2245.86 | 2226.95 | 305.1681 | 363.2399 | 370.5899 | 469.1505 | 285.433 | 480.7609 | 295.1511 | 491.8704 | 309.329 | 1431.5771 | 4952.845 | 5271.3701 | 3.11 | 26.31 | 67.78 | 273.0411 | 372.6234 |
+| Kùzu (Local Control) | Local Embedded Control (1 Thread, 256 MB Buffer Pool, Columnar C++ Engine) | N/A | N/A | N/A | 2.0188 | 2.9944 | 3.5409 | 4.7349 | 1.7873 | 1.86 | 5.1787 | 5.6311 | 3.7624 | 4.6185 | 2.1917 | 2.6332 | 118.66 | 78.31 | N/A | 0.3141 | 0.7205 |
+| Memgraph Cloud | 14-Day Trial / Free Tier (1-2 vCPU, 1 GB RAM, In-Memory C++ Engine) | 306.3849 | 1088.95 | 1065.48 | 159.2532 | 203.832 | 168.382 | 372.3722 | 161.2682 | 295.7047 | 163.0752 | 302.4422 | 163.2275 | 332.5602 | 317.9848 | 374.1399 | 5.87 | 70.59 | 214.75 | 159.6758 | 197.5218 |
+| Neo4j AuraDB | Free Tier (Burstable 0.5-1.0 vCPU, 512 MB RAM, 200k Nodes / 400k Rels limit) | 71.3743 | 6139.4 | 4458.33 | 90.7053 | 101.2988 | 96.1677 | 108.5634 | 89.7862 | 100.9494 | 93.1524 | 109.6705 | 91.2759 | 112.0175 | 178.4152 | 206.2317 | 10.8 | 83.17 | 260.66 | 80.9046 | 103.9421 |
+

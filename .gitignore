@@ -1,0 +1,33 @@
+# Environment variables and secrets (CRITICAL: Never commit credentials)
+.env
+.env.local
+*.env
+*.pem
+*.key
+*.cert
+
+# Python Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Local Database Files & Extracted Tools
+data/arangodb_db/
+data/kuzu_db/
+tools/arangodb/
+tools/arangodb_download/
+*.log
+
+# OS and IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

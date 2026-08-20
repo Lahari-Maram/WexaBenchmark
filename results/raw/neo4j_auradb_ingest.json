@@ -1,0 +1,15 @@
+{
+  "total_nodes": 37700,
+  "total_edges": 289003,
+  "total_entities": 326703,
+  "nodes_load_time_s": 6.1407,
+  "edges_load_time_s": 64.8231,
+  "index_creation_time_s": 0.4105,
+  "total_wall_clock_s": 71.3743,
+  "nodes_per_sec": 6139.4,
+  "edges_per_sec": 4458.33,
+  "entities_per_sec": 4577.32,
+  "platform": "Neo4j AuraDB",
+  "tier": "Free Tier (Burstable 0.5-1.0 vCPU, 512 MB RAM, 200k Nodes / 400k Rels limit)",
+  "batch_size": 1000
+}

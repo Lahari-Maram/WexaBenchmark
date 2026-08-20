@@ -1,0 +1,53 @@
+[
+  {
+    "concurrency_clients": 1,
+    "duration_seconds": 30.01,
+    "total_operations": 2543,
+    "successful_operations": 2543,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 84.74,
+    "read_p50_ms": 5.2857,
+    "read_p95_ms": 20.5513,
+    "read_mean_ms": 7.7881,
+    "write_p50_ms": 18.8658,
+    "write_p95_ms": 80.0402,
+    "write_mean_ms": 28.6047,
+    "platform": "ArangoDB",
+    "tier": "Self-Hosted Standalone (1.0 vCPU Affinity 0x1, 256 MB Block Cache, 64 MB Memtable, RocksDB)"
+  },
+  {
+    "concurrency_clients": 10,
+    "duration_seconds": 30.09,
+    "total_operations": 2494,
+    "successful_operations": 2494,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 82.88,
+    "read_p50_ms": 96.112,
+    "read_p95_ms": 263.7255,
+    "read_mean_ms": 112.6838,
+    "write_p50_ms": 144.9207,
+    "write_p95_ms": 312.0995,
+    "write_mean_ms": 151.9645,
+    "platform": "ArangoDB",
+    "tier": "Self-Hosted Standalone (1.0 vCPU Affinity 0x1, 256 MB Block Cache, 64 MB Memtable, RocksDB)"
+  },
+  {
+    "concurrency_clients": 40,
+    "duration_seconds": 30.62,
+    "total_operations": 2141,
+    "successful_operations": 2141,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 69.91,
+    "read_p50_ms": 568.4034,
+    "read_p95_ms": 910.5624,
+    "read_mean_ms": 556.2356,
+    "write_p50_ms": 639.3734,
+    "write_p95_ms": 968.9637,
+    "write_mean_ms": 607.8307,
+    "platform": "ArangoDB",
+    "tier": "Self-Hosted Standalone (1.0 vCPU Affinity 0x1, 256 MB Block Cache, 64 MB Memtable, RocksDB)"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "total_nodes": 37700,
+  "total_edges": 289003,
+  "total_entities": 326703,
+  "nodes_load_time_s": 1.5718,
+  "edges_load_time_s": 26.8154,
+  "index_creation_time_s": 1.049,
+  "total_wall_clock_s": 29.4363,
+  "nodes_per_sec": 23984.72,
+  "edges_per_sec": 10777.49,
+  "entities_per_sec": 11098.66,
+  "platform": "ArangoDB",
+  "tier": "Self-Hosted Standalone (1.0 vCPU Affinity 0x1, 256 MB Block Cache, 64 MB Memtable, RocksDB)",
+  "batch_size": 1000
+}

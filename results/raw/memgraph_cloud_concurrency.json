@@ -1,0 +1,53 @@
+[
+  {
+    "concurrency_clients": 1,
+    "duration_seconds": 30.16,
+    "total_operations": 177,
+    "successful_operations": 177,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 5.87,
+    "read_p50_ms": 159.4139,
+    "read_p95_ms": 290.1806,
+    "read_mean_ms": 172.5436,
+    "write_p50_ms": 158.6433,
+    "write_p95_ms": 203.3273,
+    "write_mean_ms": 161.063,
+    "platform": "Memgraph Cloud",
+    "tier": "14-Day Trial / Free Tier (1-2 vCPU, 1 GB RAM, In-Memory C++ Engine)"
+  },
+  {
+    "concurrency_clients": 10,
+    "duration_seconds": 30.15,
+    "total_operations": 2128,
+    "successful_operations": 2128,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 70.59,
+    "read_p50_ms": 140.1723,
+    "read_p95_ms": 171.0637,
+    "read_mean_ms": 142.8179,
+    "write_p50_ms": 135.6748,
+    "write_p95_ms": 164.1427,
+    "write_mean_ms": 135.3441,
+    "platform": "Memgraph Cloud",
+    "tier": "14-Day Trial / Free Tier (1-2 vCPU, 1 GB RAM, In-Memory C++ Engine)"
+  },
+  {
+    "concurrency_clients": 40,
+    "duration_seconds": 30.16,
+    "total_operations": 6477,
+    "successful_operations": 6477,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 214.75,
+    "read_p50_ms": 162.5046,
+    "read_p95_ms": 361.8665,
+    "read_mean_ms": 194.5368,
+    "write_p50_ms": 136.0884,
+    "write_p95_ms": 214.3616,
+    "write_mean_ms": 147.849,
+    "platform": "Memgraph Cloud",
+    "tier": "14-Day Trial / Free Tier (1-2 vCPU, 1 GB RAM, In-Memory C++ Engine)"
+  }
+]

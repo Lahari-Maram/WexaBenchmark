@@ -1,0 +1,36 @@
+[
+  {
+    "concurrency_clients": 1,
+    "duration_seconds": 3.0,
+    "total_operations": 356,
+    "successful_operations": 356,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 118.66,
+    "read_p50_ms": 6.921,
+    "read_p95_ms": 18.25,
+    "read_mean_ms": 8.5868,
+    "write_p50_ms": 6.284,
+    "write_p95_ms": 13.1452,
+    "write_mean_ms": 7.4776,
+    "platform": "K\u00f9zu (Local Control)",
+    "tier": "Local Embedded Control (1 Thread, 256 MB Buffer Pool, Columnar C++ Engine)"
+  },
+  {
+    "concurrency_clients": 2,
+    "duration_seconds": 3.03,
+    "total_operations": 237,
+    "successful_operations": 237,
+    "failed_operations": 0,
+    "error_rate_pct": 0.0,
+    "throughput_qps": 78.31,
+    "read_p50_ms": 26.0061,
+    "read_p95_ms": 39.9983,
+    "read_mean_ms": 25.7007,
+    "write_p50_ms": 22.7351,
+    "write_p95_ms": 38.8335,
+    "write_mean_ms": 23.9464,
+    "platform": "K\u00f9zu (Local Control)",
+    "tier": "Local Embedded Control (1 Thread, 256 MB Buffer Pool, Columnar C++ Engine)"
+  }
+]
